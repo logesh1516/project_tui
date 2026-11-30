@@ -11,7 +11,7 @@ use ratatui::{
    widgets::{Block, Paragraph, Widget},
 cmlent
 l
-
+l
 // A
 NCHOR_END: imports
 //rust 
